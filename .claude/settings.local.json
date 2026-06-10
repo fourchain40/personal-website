@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm -v)",
+      "Bash(npx create-next-app@14.2.35 . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(which node *)",
+      "Read(//usr/local/bin/**)",
+      "Read(//Users/naadkundu/**)",
+      "Read(//usr/**)",
+      "Read(//Users/naadkundu/.nvm/versions/**)",
+      "Read(//Users/naadkundu/.nvm/**)",
+      "Bash(/Users/naadkundu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/node --version)",
+      "Bash(/Users/naadkundu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/npm --version)",
+      "Bash(/opt/homebrew/bin/brew --version)",
+      "Bash(/usr/local/bin/brew --version)",
+      "Bash(brew install *)",
+      "Bash(npm --version)",
+      "Bash(/usr/local/bin/node --version)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(brew --prefix node)",
+      "Bash(brew list *)",
+      "Bash(/usr/local/opt/node/bin/node --version)",
+      "Bash(/usr/local/opt/node/bin/npm --version)",
+      "Bash(curl -fsSL \"https://nodejs.org/dist/v20.19.2/node-v20.19.2-darwin-arm64.tar.gz\" -o /tmp/node.tar.gz)",
+      "Bash(tar -xzf /tmp/node.tar.gz -C /tmp/)",
+      "Read(//tmp/node-v20.19.2-darwin-arm64/**)",
+      "Bash(chmod -R u+w \"/Users/naadkundu/Documents/personal website/node_modules\")",
+      "Bash(sleep 4 && cat /tmp/nextjs-dev.log)",
+      "Read(//private/tmp/**)"
+    ]
+  }
+}
